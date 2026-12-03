@@ -186,7 +186,7 @@ Its **key**, used in maps throughout both formats, is:
 <category>:<identity>
 ```
 
-for example `tool:get_weather`.
+for example `tool:some_tool`.
 
 ---
 
@@ -301,7 +301,7 @@ read.
   "revisionUsed": "2026-07-28",
   "transport": "stdio",
   "surfaceRoot": "sha256:...",
-  "descriptorHashes": { "tool:get_weather": "sha256:..." },
+  "descriptorHashes": { "tool:some_tool": "sha256:..." },
   "toolVersion": "0.1.0",
   "durationMs": 42,
   "previousHash": "sha256:...",
@@ -405,9 +405,9 @@ One JSON object per file.
 {
   "serverId": "a1b2c3d4",
   "surfaceRoot": "sha256:...",
-  "descriptorHashes": { "tool:get_weather": "sha256:..." },
+  "descriptorHashes": { "tool:some_tool": "sha256:..." },
   "fieldHashes": {
-    "tool:get_weather": {
+    "tool:some_tool": {
       "description": "sha256:...",
       "input": "sha256:...",
       "rest": "sha256:..."

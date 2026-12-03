@@ -7,6 +7,16 @@ this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-03
+
+### Changed
+
+- The README now says near the top that mcpsteward is a command line tool and names
+  the six tools it offers when run as an MCP server.
+- Code examples in the README and in `docs/formats.md` use a generic placeholder tool
+  name, so a directory that reads tool names out of the README does not mistake an
+  example for one of mcpsteward's own tools.
+
 ## [0.2.0] - 2026-11-14
 
 Includes what was prepared as 0.1.2, which was never published.
@@ -110,7 +120,8 @@ First release.
 - Zero runtime dependencies. No telemetry, no account, no cloud service, and no
   network access except to the servers you ask it to inspect.
 
-[Unreleased]: https://github.com/ITheroSolutions/mcpsteward/compare/v0.1.2...HEAD
-[0.1.2]: https://github.com/ITheroSolutions/mcpsteward/compare/v0.1.1...v0.1.2
+[Unreleased]: https://github.com/ITheroSolutions/mcpsteward/compare/v0.2.1...HEAD
+[0.2.1]: https://github.com/ITheroSolutions/mcpsteward/compare/v0.2.0...v0.2.1
+[0.2.0]: https://github.com/ITheroSolutions/mcpsteward/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/ITheroSolutions/mcpsteward/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/ITheroSolutions/mcpsteward/releases/tag/v0.1.0

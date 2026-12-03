@@ -8,6 +8,10 @@
 
 Know what your MCP servers are advertising, and prove it has not changed.
 
+mcpsteward is a command line tool. Run as an MCP server (`mcpsteward mcp`), it offers
+six inspection tools: `discover_servers`, `capture_surface`, `check_conformance`,
+`diff_against_trust`, `verify_ledger` and `check_policy`.
+
 **No cloud. No account. No telemetry. No LLM calls anywhere in the core.** Every
 finding is deterministic and carries a specification citation you can check.
 
@@ -295,7 +299,7 @@ was checked is the one that answers. Nothing is sent when the server changed
 ```js
 import { callApprovedTool } from 'mcpsteward/api';
 
-const { result } = await callApprovedTool(server, pin, 'get_weather', { location: 'Sarnia' });
+const { result } = await callApprovedTool(server, pin, 'some_tool', { query: 'example' });
 console.log(result.isError ? 'the tool reported a failure' : result.text);
 ```
 
