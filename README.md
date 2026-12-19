@@ -6,6 +6,8 @@
   </picture>
 </h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-itherosolutions-mcpsteward-750b1e12/badge.svg)](https://www.tensorblock.co/mcp/servers/github-itherosolutions-mcpsteward-750b1e12)
+
 Know what your MCP servers are advertising, and prove it has not changed.
 
 mcpsteward is a command line tool. Run as an MCP server (`mcpsteward mcp`), it offers
